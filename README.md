@@ -1,6 +1,6 @@
 # Minecraft DS
 
-Minecraft DS is a Minecraft Demake project for the Nintendo DS, written in C using **BlocksDS libs**.
+Minecraft DS is a Minecraft Demake project for the Nintendo DS, written in *C* using **BlocksDS libs**.
 > **A playable voxel-based technical demo running on Nintendo DS hardware.**
 
 >[!IMPORTANT]
